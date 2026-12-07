@@ -17,4 +17,4 @@ One network is generated for each prefix and for each pair of prefixes.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58`
+SHA-256: `68d93c4d8caf6ca15b5ac3d564e0201a78f2d9432ee679707384bba12aab2546`

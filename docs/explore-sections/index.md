@@ -71,11 +71,11 @@
 
 - Souppaya, Murugiah; Scarfone, Karen; Dodson, Donna (2022). [Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities](<https://doi.org/10.6028/NIST.SP.800-218>). Final NIST framework for integrating secure development practices into existing development lifecycles.
 - Chandramouli, Ramaswamy; Kautz, Frederick; Torres-Arias, Santiago (2024). [Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines](<https://doi.org/10.6028/NIST.SP.800-204D>). Final NIST guidance for incorporating software supply chain assurance measures into pipelines.
-- Cybersecurity and Infrastructure Security Agency; others (2026). [2026 Minimum Elements for a Software Bill of Materials (SBOM)](<https://www.cyber.gov.au/publication/2026-minimum-elements-for-a-software-bill-of-materials-sbom>). Joint updated guidance replacing the 2021 NTIA minimum elements; use to distinguish inventory content expectations from claims of security.
+- Cybersecurity and Infrastructure Security Agency; others (2026). [2026 Minimum Elements for a Software Bill of Materials (SBOM)](<https://www.ic3.gov/CSA/2026/260729.pdf>). Joint updated guidance replacing the 2021 NTIA minimum elements; use to distinguish inventory content expectations from claims of security.
 - SLSA Community (2025). [SLSA Specification, Version 1.2](<https://slsa.dev/spec/v1.2/>). Versioned industry specification for incremental supply chain assurance; version 1.2 released 2025-11-24.
 - Open Source Security Foundation (Year not recorded). [Developing Secure Software (LFD121)](<https://lfd121.openssf.org/lfd121>). Free practitioner training material; useful as an instructional comparator, not empirical evidence of educational effectiveness.
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58`
+SHA-256: `68d93c4d8caf6ca15b5ac3d564e0201a78f2d9432ee679707384bba12aab2546`
