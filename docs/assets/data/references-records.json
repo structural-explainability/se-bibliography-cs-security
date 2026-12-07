@@ -1,0 +1,539 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "records": [
+    {
+      "key": "cc2020taskforce2020curricula",
+      "kind": "book",
+      "title": "Computing Curricula 2020: Paradigms for Global Computing Education",
+      "year": 2020,
+      "authors": [
+        "CC2020 Task Force"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:competency",
+        "topic:curriculum",
+        "topic:professional-practice"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://doi.org/10.1145/3467967",
+      "doi": "10.1145/3467967",
+      "annotation": "Cross-disciplinary curricular guidance linking knowledge, skills, and dispositions.",
+      "editors": []
+    },
+    {
+      "key": "kumar2024cs2023",
+      "kind": "book",
+      "title": "Computer Science Curricula 2023",
+      "year": 2024,
+      "authors": [
+        "Kumar, Amruth N.",
+        "Raj, Rajendra K.",
+        "Aly, Sherif G.",
+        "Anderson, Monica D.",
+        "Becker, Brett A.",
+        "Blumenthal, Richard L.",
+        "Eaton, Eric",
+        "Epstein, Susan L.",
+        "Goldweber, Michael",
+        "Jalote, Pankaj",
+        "Lea, Douglas",
+        "Oudshoorn, Michael",
+        "Pias, Marcelo",
+        "Reiser, Susan",
+        "Servin, Christian",
+        "Simha, Rahul",
+        "Winters, Titus",
+        "Xiang, Qiao"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:competency",
+        "topic:curriculum",
+        "topic:professional-practice",
+        "topic:security-education"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://csed.acm.org/",
+      "doi": "10.1145/3664191",
+      "annotation": "Current computer science curricular framework; supports analysis of professional dispositions and security competencies.",
+      "editors": []
+    },
+    {
+      "key": "gulikers2004authentic",
+      "kind": "article",
+      "title": "A Five-Dimensional Framework for Authentic Assessment",
+      "year": 2004,
+      "authors": [
+        "Gulikers, Judith T. M.",
+        "Bastiaens, Theo J.",
+        "Kirschner, Paul A."
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:authentic-assessment",
+        "topic:professional-practice"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://doi.org/10.1007/BF02504676",
+      "doi": "10.1007/BF02504676",
+      "annotation": "Framework for relating assessment design to professional practice; relevant to assessing complete project artifacts.",
+      "editors": []
+    },
+    {
+      "key": "suleiman2025project",
+      "kind": "article",
+      "title": "Systematic Literature Review on Project-Based Learning in Computing Education",
+      "year": 2025,
+      "authors": [
+        "Suleiman, Ahmad Daudu",
+        "Hou, Daqing",
+        "Liu, Yu",
+        "DeWaters, Jan E.",
+        "Shepherd, David C.",
+        "de Souza, Juliana Gonçalves"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:project-based-learning",
+        "topic:authentic-practice",
+        "topic:curriculum",
+        "venue:toce"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://doi.org/10.1145/3743684",
+      "doi": "10.1145/3743684",
+      "annotation": "Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.",
+      "editors": []
+    },
+    {
+      "key": "csec2017curricula",
+      "kind": "techreport",
+      "title": "Cybersecurity Curricula 2017: Curriculum Guidelines for Post-Secondary Degree Programs in Cybersecurity",
+      "year": 2017,
+      "authors": [
+        "Joint Task Force on Cybersecurity Education"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:curriculum",
+        "topic:competency"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://cybered.hosting.acm.org/wp/",
+      "doi": "10.1145/3184594",
+      "annotation": "Consensus cybersecurity curriculum guidance; establishes disciplinary context for security across computing programs.",
+      "editors": []
+    },
+    {
+      "key": "downingharris2025teaching",
+      "kind": "article",
+      "title": "Teaching Secure Supply Chain Risk: Experiment in an Introduction to Cybersecurity Course",
+      "year": 2025,
+      "authors": [
+        "Downing-Harris, Terry",
+        "Kaza, Siddharth",
+        "Taylor, Blair",
+        "Song, Yeong-Tae"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:software-supply-chain",
+        "topic:curriculum",
+        "topic:project-based-learning"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://doi.org/10.53735/cisse.v12i1.212",
+      "doi": "10.53735/cisse.v12i1.212",
+      "annotation": "Directly relevant curricular integration study; compare its course context and learning modules with security embedded in routine Python projects.",
+      "editors": []
+    },
+    {
+      "key": "mittal2025curricular",
+      "kind": "inproceedings",
+      "title": "Curricular Integration of DevSecOps: A Real-World Pipeline Approach to Secure Software Engineering Education",
+      "year": 2025,
+      "authors": [
+        "Mittal, Akshay",
+        "Sudarsan, Shalini",
+        "Sekar, Akshay"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:devsecops",
+        "topic:ci-cd",
+        "topic:project-based-learning",
+        "topic:authentic-assessment"
+      ],
+      "section": "Security education and professional competencies",
+      "url": "https://doi.org/10.1145/3769694.3771132",
+      "doi": "10.1145/3769694.3771132",
+      "annotation": "Direct related work on scaffolded secure pipelines and artifact-based assessment; distinguish course-specific module design from reusable cross-course infrastructure.",
+      "editors": []
+    },
+    {
+      "key": "taylor2011injections",
+      "kind": "inproceedings",
+      "title": "Security Injections: Modules to Help Students Remember, Understand, and Apply Secure Coding Techniques",
+      "year": 2011,
+      "authors": [
+        "Taylor, Blair",
+        "Kaza, Siddharth"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-coding",
+        "topic:curriculum-integration",
+        "venue:iticse"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://doi.org/10.1145/1999747.1999752",
+      "doi": "10.1145/1999747.1999752",
+      "annotation": "Modules that inject secure coding into existing programming courses rather than a separate security course.",
+      "editors": []
+    },
+    {
+      "key": "lehrfeld2013security",
+      "kind": "article",
+      "title": "Security for Software Engineering Education",
+      "year": 2013,
+      "authors": [
+        "Lehrfeld, Michael R.",
+        "Barrett, Martin L.",
+        "Smith, Suzanne"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-development",
+        "topic:curriculum-integration",
+        "venue:jcsc"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://dl.acm.org/doi/10.5555/2535418.2535444",
+      "doi": "",
+      "annotation": "CCSC paper on placing security within software engineering education.",
+      "editors": []
+    },
+    {
+      "key": "williams2014secure",
+      "kind": "article",
+      "title": "Teaching Secure Coding for Beginning Programmers",
+      "year": 2014,
+      "authors": [
+        "Williams, Kenneth",
+        "Yuan, Xiaohong",
+        "Yu, Huiming",
+        "Bryant, Kelvin"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-coding",
+        "venue:jcsc"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://dl.acm.org/doi/abs/10.5555/2600623.2600641",
+      "doi": "",
+      "annotation": "CCSC paper on introducing secure coding early in programming instruction.",
+      "editors": []
+    },
+    {
+      "key": "whitney2015eside",
+      "kind": "inproceedings",
+      "title": "Embedding Secure Coding Instruction into the IDE: A Field Study in an Advanced CS Course",
+      "year": 2015,
+      "authors": [
+        "Whitney, Michael",
+        "Lipford-Richter, Heather",
+        "Chu, Bill",
+        "Zhu, Jun"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-coding",
+        "topic:development-environment",
+        "venue:sigcse-ts"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://doi.org/10.1145/2676723.2677280",
+      "doi": "10.1145/2676723.2677280",
+      "annotation": "Security guidance delivered inside the development environment during ordinary project work.",
+      "editors": []
+    },
+    {
+      "key": "raina2016injections",
+      "kind": "inproceedings",
+      "title": "Security Injections 2.0: Increasing Ability to Apply Secure Coding Knowledge Using Segmented and Interactive Modules in CS0",
+      "year": 2016,
+      "authors": [
+        "Raina, Sagar",
+        "Kaza, Siddharth",
+        "Taylor, Blair"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-coding",
+        "topic:curriculum-integration",
+        "venue:sigcse-ts"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://doi.org/10.1145/2839509.2844609",
+      "doi": "10.1145/2839509.2844609",
+      "annotation": "Follow-up evaluation of injected secure coding modules in CS0.",
+      "editors": []
+    },
+    {
+      "key": "verdicchio2016cs2",
+      "kind": "article",
+      "title": "Embedding Cybersecurity in the Second Programming Course (CS2)",
+      "year": 2016,
+      "authors": [
+        "Verdicchio, Michael",
+        "Joshi, Deepti",
+        "Banik, Shankar M."
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-coding",
+        "topic:curriculum-integration",
+        "venue:jcsc"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://dl.acm.org/doi/10.5555/3015063.3015089",
+      "doi": "",
+      "annotation": "CCSC paper integrating security topics into an existing core programming course.",
+      "editors": []
+    },
+    {
+      "key": "voorhees2017injecting",
+      "kind": "article",
+      "title": "Injecting and Assessing Cybersecurity Topics Within a Computer Science Program",
+      "year": 2017,
+      "authors": [
+        "Voorhees, David P.",
+        "Das, Aparna",
+        "Choi, Cynthia C."
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:curriculum-integration",
+        "topic:competency",
+        "venue:jcsc"
+      ],
+      "section": "Secure coding instruction in computing courses",
+      "url": "https://dl.acm.org/doi/10.5555/3069658.3069670",
+      "doi": "",
+      "annotation": "CCSC program-level account of distributing and assessing security topics across a curriculum.",
+      "editors": []
+    },
+    {
+      "key": "saltzer1975protection",
+      "kind": "article",
+      "title": "The Protection of Information in Computer Systems",
+      "year": 1975,
+      "authors": [
+        "Saltzer, Jerome H.",
+        "Schroeder, Michael D."
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:secure-design",
+        "topic:least-privilege"
+      ],
+      "section": "Foundations and software supply chain research",
+      "url": "https://doi.org/10.1109/PROC.1975.9939",
+      "doi": "10.1109/PROC.1975.9939",
+      "annotation": "Foundational security design principles, including least privilege and fail-safe defaults.",
+      "editors": []
+    },
+    {
+      "key": "torresarias2019intoto",
+      "kind": "inproceedings",
+      "title": "in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes",
+      "year": 2019,
+      "authors": [
+        "Torres-Arias, Santiago",
+        "Afzali, Hammad",
+        "Kuppusamy, Trishank Karthik",
+        "Curtmola, Reza",
+        "Cappos, Justin"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:provenance",
+        "topic:attestation"
+      ],
+      "section": "Foundations and software supply chain research",
+      "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
+      "doi": "",
+      "annotation": "Research foundation for verifiable software supply chain steps and artifact integrity.",
+      "editors": []
+    },
+    {
+      "key": "ladisa2023taxonomy",
+      "kind": "inproceedings",
+      "title": "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains",
+      "year": 2023,
+      "authors": [
+        "Ladisa, Piergiorgio",
+        "Plate, Henrik",
+        "Martinez, Matias",
+        "Barais, Olivier"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:threat-modeling"
+      ],
+      "section": "Foundations and software supply chain research",
+      "url": "https://doi.org/10.1109/SP46215.2023.10179304",
+      "doi": "10.1109/SP46215.2023.10179304",
+      "annotation": "Systematizes supply chain attack vectors across development and distribution stages; useful for motivating preventive controls.",
+      "editors": []
+    },
+    {
+      "key": "williams2025research",
+      "kind": "article",
+      "title": "Research Directions in Software Supply Chain Security",
+      "year": 2025,
+      "authors": [
+        "Williams, Laurie",
+        "Benedetti, Giacomo",
+        "Hamer, Siyana",
+        "Paramitha, Ranindya",
+        "Rahman, Imranur",
+        "Tamanna, Mahzabin",
+        "Tystahl, Greg",
+        "Zahan, Nusrat",
+        "Morrison, Patrick",
+        "Acar, Yasemin",
+        "Cukier, Michel",
+        "Kästner, Christian",
+        "Kapravelos, Alexandros",
+        "Wermke, Dominik",
+        "Enck, William"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:sbom",
+        "topic:provenance"
+      ],
+      "section": "Foundations and software supply chain research",
+      "url": "https://doi.org/10.1145/3714464",
+      "doi": "10.1145/3714464",
+      "annotation": "Research agenda covering supply chain risk and current assurance mechanisms; situates teaching examples within open problems.",
+      "editors": []
+    },
+    {
+      "key": "souppaya2022ssdf",
+      "kind": "techreport",
+      "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+      "year": 2022,
+      "authors": [
+        "Souppaya, Murugiah",
+        "Scarfone, Karen",
+        "Dodson, Donna"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:secure-development",
+        "topic:software-supply-chain",
+        "topic:curriculum"
+      ],
+      "section": "Frameworks, guidance, and specifications (not peer-reviewed studies)",
+      "url": "https://doi.org/10.6028/NIST.SP.800-218",
+      "doi": "10.6028/NIST.SP.800-218",
+      "annotation": "Final NIST framework for integrating secure development practices into existing development lifecycles.",
+      "editors": []
+    },
+    {
+      "key": "chandramouli2024strategies",
+      "kind": "techreport",
+      "title": "Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines",
+      "year": 2024,
+      "authors": [
+        "Chandramouli, Ramaswamy",
+        "Kautz, Frederick",
+        "Torres-Arias, Santiago"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:ci-cd",
+        "topic:sbom",
+        "topic:attestation"
+      ],
+      "section": "Frameworks, guidance, and specifications (not peer-reviewed studies)",
+      "url": "https://doi.org/10.6028/NIST.SP.800-204D",
+      "doi": "10.6028/NIST.SP.800-204D",
+      "annotation": "Final NIST guidance for incorporating software supply chain assurance measures into pipelines.",
+      "editors": []
+    },
+    {
+      "key": "cisa2026sbom",
+      "kind": "techreport",
+      "title": "2026 Minimum Elements for a Software Bill of Materials (SBOM)",
+      "year": 2026,
+      "authors": [
+        "Cybersecurity and Infrastructure Security Agency",
+        "others"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:sbom",
+        "topic:component-identity"
+      ],
+      "section": "Frameworks, guidance, and specifications (not peer-reviewed studies)",
+      "url": "https://www.cyber.gov.au/publication/2026-minimum-elements-for-a-software-bill-of-materials-sbom",
+      "doi": "",
+      "annotation": "Joint updated guidance replacing the 2021 NTIA minimum elements; use to distinguish inventory content expectations from claims of security.",
+      "editors": []
+    },
+    {
+      "key": "slsa12specification",
+      "kind": "misc",
+      "title": "SLSA Specification, Version 1.2",
+      "year": 2025,
+      "authors": [
+        "SLSA Community"
+      ],
+      "keywords": [
+        "domain:software-security",
+        "topic:software-supply-chain",
+        "topic:provenance",
+        "topic:attestation"
+      ],
+      "section": "Frameworks, guidance, and specifications (not peer-reviewed studies)",
+      "url": "https://slsa.dev/spec/v1.2/",
+      "doi": "",
+      "annotation": "Versioned industry specification for incremental supply chain assurance; version 1.2 released 2025-11-24.",
+      "editors": []
+    },
+    {
+      "key": "openssflfd121",
+      "kind": "misc",
+      "title": "Developing Secure Software (LFD121)",
+      "year": null,
+      "authors": [
+        "Open Source Security Foundation"
+      ],
+      "keywords": [
+        "domain:security-education",
+        "topic:secure-development",
+        "topic:software-supply-chain",
+        "topic:professional-practice"
+      ],
+      "section": "Frameworks, guidance, and specifications (not peer-reviewed studies)",
+      "url": "https://lfd121.openssf.org/lfd121",
+      "doi": "",
+      "annotation": "Free practitioner training material; useful as an instructional comparator, not empirical evidence of educational effectiveness.",
+      "editors": []
+    }
+  ]
+}

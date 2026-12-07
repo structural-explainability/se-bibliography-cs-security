@@ -1,0 +1,63 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+type: software
+message: "If you use this work, please cite it using the metadata in this file (CITATION.cff)."
+
+title: "Structural Explainability: Security Practices Bibliography"
+version: "0.1.0"
+date-released: "2026-12-06"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-bibliography-cs-security"
+url: "https://github.com/structural-explainability/se-bibliography-cs-security"
+license: MIT
+
+abstract: >
+  A curated, machine-readable bibliography on professional security
+  practices and computing education, with an emphasis on graduate
+  computer science and applied analytics. The collection includes
+  scholarship on security education, curriculum integration, authentic
+  projects, secure software development, and software supply chain
+  security. It covers software bills of materials, component identity,
+  provenance, attestations, DevSecOps, and security in continuous
+  integration and delivery pipelines. Standards, technical guidance,
+  and practitioner resources complement the scholarly literature.
+  The bibliography supports scholarly research, education,
+  computational analysis and interactive literature exploration.
+  Community-contributed references are maintained separately
+  from the curated collection.
+
+keywords:
+  - structural-explainability
+  - computing-education
+  - graduate-education
+  - data-analytics-education
+  - security-education
+  - professional-practice
+  - secure-software-development
+  - software-supply-chain-security
+  - software-bill-of-materials
+  - component-identity
+  - provenance
+  - attestation
+  - devsecops
+  - ci-cd
+  - threat-modeling
+  - project-based-learning
+  - curriculum-integration
+  - bibliography
+  - bibtex
+  - bibliometrics
+  - literature-exploration
+  - data-visualization

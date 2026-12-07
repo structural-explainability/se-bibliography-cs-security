@@ -1,0 +1,28 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:computing-education",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:security-education",
+        "weights": {
+          "Documents": 11
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:software-security",
+        "weights": {
+          "Documents": 8
+        }
+      }
+    ],
+    "links": []
+  }
+}

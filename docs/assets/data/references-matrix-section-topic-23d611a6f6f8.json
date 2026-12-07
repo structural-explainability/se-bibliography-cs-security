@@ -1,0 +1,50 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "Foundations and software supply chain research": {
+      "topic:attestation": 1,
+      "topic:least-privilege": 1,
+      "topic:provenance": 2,
+      "topic:sbom": 1,
+      "topic:secure-design": 1,
+      "topic:software-supply-chain": 3,
+      "topic:threat-modeling": 1
+    },
+    "Frameworks, guidance, and specifications (not peer-reviewed studies)": {
+      "topic:attestation": 2,
+      "topic:ci-cd": 1,
+      "topic:component-identity": 1,
+      "topic:curriculum": 1,
+      "topic:professional-practice": 1,
+      "topic:provenance": 1,
+      "topic:sbom": 2,
+      "topic:secure-development": 2,
+      "topic:software-supply-chain": 5
+    },
+    "Secure coding instruction in computing courses": {
+      "topic:competency": 1,
+      "topic:curriculum-integration": 5,
+      "topic:development-environment": 1,
+      "topic:secure-coding": 5,
+      "topic:secure-development": 1
+    },
+    "Security education and professional competencies": {
+      "topic:authentic-assessment": 2,
+      "topic:authentic-practice": 1,
+      "topic:ci-cd": 1,
+      "topic:competency": 3,
+      "topic:curriculum": 5,
+      "topic:devsecops": 1,
+      "topic:professional-practice": 3,
+      "topic:project-based-learning": 3,
+      "topic:security-education": 1,
+      "topic:software-supply-chain": 1
+    }
+  }
+}

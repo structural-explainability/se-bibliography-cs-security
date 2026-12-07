@@ -1,0 +1,104 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "prefixes": {
+    "domain": {
+      "labels": 3,
+      "records": 23,
+      "single_record_labels": 0,
+      "single_record_label_list": []
+    },
+    "topic": {
+      "labels": 21,
+      "records": 23,
+      "single_record_labels": 8,
+      "single_record_label_list": [
+        "topic:authentic-practice",
+        "topic:component-identity",
+        "topic:development-environment",
+        "topic:devsecops",
+        "topic:least-privilege",
+        "topic:secure-design",
+        "topic:security-education",
+        "topic:threat-modeling"
+      ]
+    },
+    "venue": {
+      "labels": 4,
+      "records": 8,
+      "single_record_labels": 2,
+      "single_record_label_list": [
+        "venue:iticse",
+        "venue:toce"
+      ]
+    }
+  },
+  "prefix_pairs": {
+    "domain × topic": {
+      "possible_pairs": 63,
+      "observed_pairs": 30,
+      "unobserved_pairs": 33,
+      "observed_share": 0.476
+    },
+    "domain × venue": {
+      "possible_pairs": 12,
+      "observed_pairs": 4,
+      "unobserved_pairs": 8,
+      "observed_share": 0.333
+    },
+    "topic × venue": {
+      "possible_pairs": 84,
+      "observed_pairs": 12,
+      "unobserved_pairs": 72,
+      "observed_share": 0.143
+    }
+  },
+  "sections": {
+    "Security education and professional competencies": {
+      "records": 7,
+      "domain": 2,
+      "topic": 10,
+      "venue": 1
+    },
+    "Secure coding instruction in computing courses": {
+      "records": 7,
+      "domain": 1,
+      "topic": 5,
+      "venue": 3
+    },
+    "Foundations and software supply chain research": {
+      "records": 4,
+      "domain": 1,
+      "topic": 7,
+      "venue": 0
+    },
+    "Frameworks, guidance, and specifications (not peer-reviewed studies)": {
+      "records": 5,
+      "domain": 2,
+      "topic": 9,
+      "venue": 0
+    }
+  },
+  "metadata": {
+    "missing_doi": [
+      "cisa2026sbom",
+      "lehrfeld2013security",
+      "openssflfd121",
+      "slsa12specification",
+      "torresarias2019intoto",
+      "verdicchio2016cs2",
+      "voorhees2017injecting",
+      "williams2014secure"
+    ],
+    "missing_url": [],
+    "missing_doi_and_url": [],
+    "missing_annotation": [],
+    "missing_keywords": [],
+    "missing_year": [
+      "openssflfd121"
+    ]
+  }
+}

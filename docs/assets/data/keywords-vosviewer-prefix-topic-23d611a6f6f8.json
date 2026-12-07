@@ -1,0 +1,350 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "topic:attestation",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 2,
+        "label": "topic:authentic-assessment",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 3,
+        "label": "topic:authentic-practice",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "topic:ci-cd",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 5,
+        "label": "topic:competency",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 6,
+        "label": "topic:component-identity",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 7,
+        "label": "topic:curriculum",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 8,
+        "label": "topic:curriculum-integration",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 9,
+        "label": "topic:development-environment",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "topic:devsecops",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 11,
+        "label": "topic:least-privilege",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 12,
+        "label": "topic:professional-practice",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 13,
+        "label": "topic:project-based-learning",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 14,
+        "label": "topic:provenance",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 15,
+        "label": "topic:sbom",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 16,
+        "label": "topic:secure-coding",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 17,
+        "label": "topic:secure-design",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 18,
+        "label": "topic:secure-development",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 19,
+        "label": "topic:security-education",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 20,
+        "label": "topic:software-supply-chain",
+        "weights": {
+          "Documents": 9
+        }
+      },
+      {
+        "id": 21,
+        "label": "topic:threat-modeling",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 14,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 15,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 10,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 13,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 13,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 10,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 15,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 7,
+        "strength": 3
+      },
+      {
+        "source_id": 5,
+        "target_id": 8,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 5,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 12,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 7,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 20,
+        "strength": 2
+      },
+      {
+        "source_id": 8,
+        "target_id": 16,
+        "strength": 3
+      },
+      {
+        "source_id": 8,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 10,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 15,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 20,
+        "target_id": 1,
+        "strength": 3
+      },
+      {
+        "source_id": 20,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 20,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 20,
+        "target_id": 14,
+        "strength": 3
+      },
+      {
+        "source_id": 20,
+        "target_id": 15,
+        "strength": 3
+      },
+      {
+        "source_id": 20,
+        "target_id": 18,
+        "strength": 2
+      },
+      {
+        "source_id": 20,
+        "target_id": 21,
+        "strength": 1
+      }
+    ]
+  }
+}

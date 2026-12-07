@@ -1,0 +1,39 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "row_dimension": "prefix:topic",
+  "column_dimension": "prefix:venue",
+  "counts": {
+    "topic:authentic-practice": {
+      "venue:toce": 1
+    },
+    "topic:competency": {
+      "venue:jcsc": 1
+    },
+    "topic:curriculum": {
+      "venue:toce": 1
+    },
+    "topic:curriculum-integration": {
+      "venue:iticse": 1,
+      "venue:jcsc": 3,
+      "venue:sigcse-ts": 1
+    },
+    "topic:development-environment": {
+      "venue:sigcse-ts": 1
+    },
+    "topic:project-based-learning": {
+      "venue:toce": 1
+    },
+    "topic:secure-coding": {
+      "venue:iticse": 1,
+      "venue:jcsc": 2,
+      "venue:sigcse-ts": 2
+    },
+    "topic:secure-development": {
+      "venue:jcsc": 1
+    }
+  }
+}

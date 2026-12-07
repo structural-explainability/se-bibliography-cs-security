@@ -1,0 +1,77 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:computing-education",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:security-education",
+        "weights": {
+          "Documents": 11
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:software-security",
+        "weights": {
+          "Documents": 8
+        }
+      },
+      {
+        "id": 4,
+        "label": "venue:iticse",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "venue:jcsc",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 6,
+        "label": "venue:sigcse-ts",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 7,
+        "label": "venue:toce",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 5,
+        "strength": 4
+      },
+      {
+        "source_id": 2,
+        "target_id": 6,
+        "strength": 2
+      }
+    ]
+  }
+}

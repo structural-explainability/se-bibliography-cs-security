@@ -1,0 +1,636 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "Acar, Yasemin",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 2,
+        "label": "Afzali, Hammad",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "Aly, Sherif G.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "Anderson, Monica D.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "Banik, Shankar M.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "Barais, Olivier",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 7,
+        "label": "Barrett, Martin L.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "Bastiaens, Theo J.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 9,
+        "label": "Becker, Brett A.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "Benedetti, Giacomo",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 11,
+        "label": "Blumenthal, Richard L.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 12,
+        "label": "Bryant, Kelvin",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 13,
+        "label": "CC2020 Task Force",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 14,
+        "label": "Cappos, Justin",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "Chandramouli, Ramaswamy",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 16,
+        "label": "Choi, Cynthia C.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 17,
+        "label": "Chu, Bill",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 18,
+        "label": "Cukier, Michel",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 19,
+        "label": "Curtmola, Reza",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 20,
+        "label": "Cybersecurity and Infrastructure Security Agency",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 21,
+        "label": "Das, Aparna",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 22,
+        "label": "DeWaters, Jan E.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 23,
+        "label": "Dodson, Donna",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 24,
+        "label": "Downing-Harris, Terry",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 25,
+        "label": "Eaton, Eric",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 26,
+        "label": "Enck, William",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 27,
+        "label": "Epstein, Susan L.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 28,
+        "label": "Goldweber, Michael",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 29,
+        "label": "Gulikers, Judith T. M.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 30,
+        "label": "Hamer, Siyana",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 31,
+        "label": "Hou, Daqing",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 32,
+        "label": "Jalote, Pankaj",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 33,
+        "label": "Joint Task Force on Cybersecurity Education",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 34,
+        "label": "Joshi, Deepti",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 35,
+        "label": "Kapravelos, Alexandros",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 36,
+        "label": "Kautz, Frederick",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 37,
+        "label": "Kaza, Siddharth",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 38,
+        "label": "Kirschner, Paul A.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 39,
+        "label": "Kumar, Amruth N.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 40,
+        "label": "Kuppusamy, Trishank Karthik",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 41,
+        "label": "Kästner, Christian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 42,
+        "label": "Ladisa, Piergiorgio",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 43,
+        "label": "Lea, Douglas",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 44,
+        "label": "Lehrfeld, Michael R.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 45,
+        "label": "Lipford-Richter, Heather",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 46,
+        "label": "Liu, Yu",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 47,
+        "label": "Martinez, Matias",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 48,
+        "label": "Mittal, Akshay",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 49,
+        "label": "Morrison, Patrick",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 50,
+        "label": "Open Source Security Foundation",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 51,
+        "label": "Oudshoorn, Michael",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 52,
+        "label": "Paramitha, Ranindya",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 53,
+        "label": "Pias, Marcelo",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 54,
+        "label": "Plate, Henrik",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 55,
+        "label": "Rahman, Imranur",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 56,
+        "label": "Raina, Sagar",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 57,
+        "label": "Raj, Rajendra K.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 58,
+        "label": "Reiser, Susan",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 59,
+        "label": "SLSA Community",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 60,
+        "label": "Saltzer, Jerome H.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 61,
+        "label": "Scarfone, Karen",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 62,
+        "label": "Schroeder, Michael D.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 63,
+        "label": "Sekar, Akshay",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 64,
+        "label": "Servin, Christian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 65,
+        "label": "Shepherd, David C.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 66,
+        "label": "Simha, Rahul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 67,
+        "label": "Smith, Suzanne",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 68,
+        "label": "Song, Yeong-Tae",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 69,
+        "label": "Souppaya, Murugiah",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 70,
+        "label": "Sudarsan, Shalini",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 71,
+        "label": "Suleiman, Ahmad Daudu",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 72,
+        "label": "Tamanna, Mahzabin",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 73,
+        "label": "Taylor, Blair",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 74,
+        "label": "Torres-Arias, Santiago",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 75,
+        "label": "Tystahl, Greg",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 76,
+        "label": "Verdicchio, Michael",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 77,
+        "label": "Voorhees, David P.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 78,
+        "label": "Wermke, Dominik",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 79,
+        "label": "Whitney, Michael",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 80,
+        "label": "Williams, Kenneth",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 81,
+        "label": "Williams, Laurie",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 82,
+        "label": "Winters, Titus",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 83,
+        "label": "Xiang, Qiao",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 84,
+        "label": "Yu, Huiming",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 85,
+        "label": "Yuan, Xiaohong",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 86,
+        "label": "Zahan, Nusrat",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 87,
+        "label": "Zhu, Jun",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 88,
+        "label": "de Souza, Juliana Gonçalves",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 89,
+        "label": "others",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 37,
+        "target_id": 73,
+        "strength": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "counts": {
+    "Security education and professional competencies": 7,
+    "Secure coding instruction in computing courses": 7,
+    "Foundations and software supply chain research": 4,
+    "Frameworks, guidance, and specifications (not peer-reviewed studies)": 5
+  }
+}

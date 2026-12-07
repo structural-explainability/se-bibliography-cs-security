@@ -1,0 +1,32 @@
+row,column,records
+Foundations and software supply chain research,topic:attestation,1
+Foundations and software supply chain research,topic:least-privilege,1
+Foundations and software supply chain research,topic:provenance,2
+Foundations and software supply chain research,topic:sbom,1
+Foundations and software supply chain research,topic:secure-design,1
+Foundations and software supply chain research,topic:software-supply-chain,3
+Foundations and software supply chain research,topic:threat-modeling,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:attestation,2
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:ci-cd,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:component-identity,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:curriculum,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:professional-practice,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:provenance,1
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:sbom,2
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:secure-development,2
+"Frameworks, guidance, and specifications (not peer-reviewed studies)",topic:software-supply-chain,5
+Secure coding instruction in computing courses,topic:competency,1
+Secure coding instruction in computing courses,topic:curriculum-integration,5
+Secure coding instruction in computing courses,topic:development-environment,1
+Secure coding instruction in computing courses,topic:secure-coding,5
+Secure coding instruction in computing courses,topic:secure-development,1
+Security education and professional competencies,topic:authentic-assessment,2
+Security education and professional competencies,topic:authentic-practice,1
+Security education and professional competencies,topic:ci-cd,1
+Security education and professional competencies,topic:competency,3
+Security education and professional competencies,topic:curriculum,5
+Security education and professional competencies,topic:devsecops,1
+Security education and professional competencies,topic:professional-practice,3
+Security education and professional competencies,topic:project-based-learning,3
+Security education and professional competencies,topic:security-education,1
+Security education and professional competencies,topic:software-supply-chain,1

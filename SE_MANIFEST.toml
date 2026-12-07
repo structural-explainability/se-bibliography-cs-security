@@ -1,0 +1,71 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.1"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+[repository]
+organization = "structural-explainability"
+name = "se-bibliography-cs-security"
+class = "bibliography"
+kind = "cs-security"
+status = "active"
+since = "2026"
+summary = "Curated scholarly bibliography on professional security practices, secure software development, software supply chain assurance and security integration across the computing curriculum."
+
+[layer]
+space = "research"
+role = "bibliography"
+
+[depends]
+required = [
+    { repository = "structural-explainability/se-bibliography", kind = "tooling", version = ">=0.5.0", reason = "Bibliography analysis and visualization." },
+]
+optional = []
+
+[provides]
+artifacts = [
+    "README.md",
+    "references-contributed.bib",
+    "references-curated.bib",
+    "references-keywords.md",
+]
+
+[scope]
+includes = [
+    "curated literature on computing security education and professional security practice",
+    "security competencies, curriculum integration and authentic assessment",
+    "secure software design, development and threat modeling",
+    "software supply chain security, dependency assurance and component identity",
+    "software bills of materials, provenance and attestations",
+    "DevSecOps and security in continuous integration and delivery pipelines",
+    "security standards, frameworks, technical guidance and practitioner resources",
+    "bibliographic metadata, keywords and annotations",
+    "independently attributable community contributions",
+    "computational literature exploration and visualization",
+    "machine-readable bibliographic data for independent reuse",
+]
+
+excludes = [
+    "comprehensive coverage of cybersecurity or computing education literature",
+    "authoritative security classifications or taxonomies",
+    "implementation, certification or auditing of software security controls",
+    "claims of security assurance or instructional effectiveness unsupported by evidence",
+    "scientific experimental commitments and finalized run records",
+    "automatic inclusion of community-contributed references",
+    "claims of originality based solely on literature organization",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+[traceability]
+identifier_map = "none"

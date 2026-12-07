@@ -1,0 +1,12 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "counts": {
+    "domain:security-education": 11,
+    "domain:software-security": 8,
+    "domain:computing-education": 4
+  }
+}

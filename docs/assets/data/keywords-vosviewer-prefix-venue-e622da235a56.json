@@ -1,0 +1,35 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "venue:iticse",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 2,
+        "label": "venue:jcsc",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 3,
+        "label": "venue:sigcse-ts",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 4,
+        "label": "venue:toce",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": []
+  }
+}

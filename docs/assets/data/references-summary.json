@@ -1,0 +1,28 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "6a8519e4758f24fbe3dba7d2bdfba72420181ebb5e46e1bc40368bb7ab3fbe58",
+    "commit": null
+  },
+  "metrics": {
+    "records": 23,
+    "sections": 4,
+    "earliest_year": 1975,
+    "latest_year": 2026,
+    "year_span": 51,
+    "missing_year": 1,
+    "author_labels": 89,
+    "keyword_labels": 28,
+    "missing_authors": 0,
+    "editor_labels": 0,
+    "editor_only_records": 0,
+    "missing_authors_and_editors": 0,
+    "missing_keywords": 0
+  },
+  "sections": {
+    "Security education and professional competencies": 7,
+    "Secure coding instruction in computing courses": 7,
+    "Foundations and software supply chain research": 4,
+    "Frameworks, guidance, and specifications (not peer-reviewed studies)": 5
+  }
+}
